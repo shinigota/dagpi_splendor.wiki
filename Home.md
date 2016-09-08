@@ -6,10 +6,7 @@
     </head>
     <body>
         <div>
-            <h1>Welcome to the dagpi_splendor wiki!</h1>
-            
-        
-        
+            <h1>Welcome to the dagpi_splendor wiki!</h1>  
         </div>
     </body>
 </html>
