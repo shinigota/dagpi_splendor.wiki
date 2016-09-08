@@ -7,7 +7,7 @@
     <body>
         <div>
             <h1>UML</h1>
-            <img src="/dagpi_splendor/SplendorDoc/DiagramClassSplendor.png">
+            <img src="https://github.com/shinigota/dagpi_splendor/blob/master/SplendorDoc/DiagramClassSplendor.png?raw=true">
         </div>
     </body>
 </html>
