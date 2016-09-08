@@ -6,7 +6,12 @@
     </head>
     <body>
         <div>
-            <h1>Welcome to the dagpi_splendor wiki!</h1>  
+            <h1>Welcome to the dagpi_splendor wiki!</h1>
+            <ul>
+                <li><a>UML</a></li>
+                <li><a>Specifications Fonctionnelles</a></li>
+                <li><a>Specifications Détaillées</a></li>
+            </ul>
         </div>
     </body>
 </html>
